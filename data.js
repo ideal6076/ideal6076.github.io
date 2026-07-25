@@ -14,7 +14,7 @@ const SITE = {
     enName: "Xiaoxi Cao",
     role: "产业经济学 · 讲师",
     affiliation: "天津工业大学",
-    bio: "主要关注人工智能与数字经济对产业升级、企业战略与环境可持续发展的影响，运用因果推断、机器学习与空间计量方法开展实证研究。已在 Regional Studies、Technology in Society、Research Policy 等 SSCI/SCI/CSSCI 期刊发表论文多篇，Google Scholar 与 CNKI 累计被引 400+ 次。",
+    bio: "主要关注人工智能与数字经济对产业升级、企业战略与环境可持续发展的影响，运用因果推断、机器学习与空间计量方法开展实证研究。已在 Regional Studies、Technology in Society、中国人口·资源与环境等 SSCI/SCI/CSSCI 期刊发表论文多篇，Google Scholar 与 CNKI 累计被引 400+ 次。",
     email: "2831789607@qq.com",
     phone: "131-3215-5672",
     photo: "assets/photo.jpg",
