@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>曹效喜 · 个人主页 | Xiaoxi Cao</title>
+<meta name="description" content="曹效喜（Xiaoxi Cao），天津工业大学讲师，南开大学产业经济学博士。研究方向：人工智能驱动的产业升级与经济增长、人工智能对产业组织与企业战略的影响、数字经济与环境可持续发展。">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== 顶部导航 ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand"><span id="navName">曹效喜</span><span id="navEn">·Cao Xiaoxi</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">个人简介</a>
+      <a href="#education">教育/工作</a>
+      <a href="#research">研究方向</a>
+      <a href="#publications">学术论文</a>
+      <a href="#projects">科研项目</a>
+      <a href="#honors">主要荣誉</a>
+      <a href="#experience">调研经历</a>
+      <a href="#contact">联系方式</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="切换深色模式">🌙</button>
+    <button class="menu-btn" id="menuBtn" aria-label="菜单">☰</button>
+  </div>
+</header>
+
+<!-- ===== 头部 / Hero ===== -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-photo">
+      <img id="photo" src="assets/photo.jpg" alt="证件照">
+    </div>
+    <div class="hero-text">
+      <h1><span id="hName">曹效喜</span> <span class="en" id="hEn">Xiaoxi Cao</span></h1>
+      <p class="role" id="hRole">产业经济学 · 讲师</p>
+      <p class="affil" id="hAffil">天津工业大学</p>
+      <p class="bio" id="hBio"></p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#publications">查看论文</a>
+        <a class="btn" id="hMail" href="mailto:">联系我</a>
+      </div>
+      <div class="hero-stats" id="hStats"></div>
+    </div>
+  </div>
+</section>
+
+<main class="container">
+
+  <!-- ===== 个人简介 ===== -->
+  <section id="about" class="block">
+    <h2 class="sec-title"><span>个人简介</span></h2>
+    <div class="about-grid">
+      <div class="info-card">
+        <h3>基本信息</h3>
+        <ul class="kv" id="infoKV"></ul>
+      </div>
+      <div class="about-extra">
+        <h3>学术服务与社会兼职</h3>
+        <ul class="dot" id="serviceList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 教育背景 / 工作经历 ===== -->
+  <section id="education" class="block">
+    <h2 class="sec-title"><span>教育背景 / 工作经历</span></h2>
+    <div class="timeline" id="eduTimeline"></div>
+  </section>
+
+  <!-- ===== 研究方向 ===== -->
+  <section id="research" class="block">
+    <h2 class="sec-title"><span>研究方向</span></h2>
+    <div class="cards" id="researchCards"></div>
+  </section>
+
+  <!-- ===== 学术论文 ===== -->
+  <section id="publications" class="block">
+    <h2 class="sec-title"><span>学术论文</span></h2>
+    <h3 class="sub">一、已发表论文</h3>
+    <ol class="papers" id="pubList"></ol>
+    <h3 class="sub">二、工作论文（Working Papers）</h3>
+    <ol class="papers" id="workList"></ol>
+  </section>
+
+  <!-- ===== 科研项目 ===== -->
+  <section id="projects" class="block">
+    <h2 class="sec-title"><span>参与的科研项目</span></h2>
+    <ul class="proj" id="projList"></ul>
+  </section>
+
+  <!-- ===== 主要荣誉 ===== -->
+  <section id="honors" class="block">
+    <h2 class="sec-title"><span>主要荣誉</span></h2>
+    <div class="honors" id="honorList"></div>
+  </section>
+
+  <!-- ===== 调研与助教经历 ===== -->
+  <section id="experience" class="block">
+    <h2 class="sec-title"><span>调研与助教经历</span></h2>
+    <ul class="dot" id="expList"></ul>
+  </section>
+
+  <!-- ===== 联系方式 ===== -->
+  <section id="contact" class="block contact">
+    <h2 class="sec-title"><span>联系方式</span></h2>
+    <div class="contact-box">
+      <p>欢迎就学术研究、合作与学术交流与我联系。</p>
+      <ul class="contact-list" id="contactList"></ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p>© <span id="year"></span> <span id="footName">曹效喜</span> (Xiaoxi Cao) · 天津工业大学 讲师</p>
+  <p class="foot-note">本页面基于个人简历生成，仅供学术交流使用。</p>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
