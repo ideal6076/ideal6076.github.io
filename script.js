@@ -45,7 +45,7 @@ function render() {
   $("hBio").textContent = s.profile.bio;
   $("hMail").href = "mailto:" + s.profile.email;
   $("footName").textContent = s.profile.name;
-  document.title = `${s.profile.name} · 个人主页 | ${s.profile.enName}`;
+  document.title = s.profile.title || `${s.profile.name} · 个人主页 | ${s.profile.enName}`;
 
   // 统计
   $("hStats").innerHTML = s.profile.stats.map(st =>

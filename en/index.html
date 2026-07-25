@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Xiaoxi Cao · Personal Homepage</title>
+<meta name="description" content="Xiaoxi Cao (曹效喜), Lecturer at Tiangong University, Ph.D. in Industrial Economics from Nankai University. Research interests: AI-driven industrial upgrading and economic growth, AI and industrial organization, digital economy and environmental sustainability.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== Top Navigation ===== -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand"><span id="navName">Xiaoxi Cao</span><span id="navEn">·曹效喜</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">About</a>
+      <a href="#education">Education &amp; Work</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#projects">Projects</a>
+      <a href="#honors">Honors</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="/" class="lang-toggle" id="langToggle" aria-label="中文版">中文</a>
+    <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-photo">
+      <img id="photo" src="assets/photo.jpg" alt="Portrait">
+    </div>
+    <div class="hero-text">
+      <h1><span id="hName">Xiaoxi Cao</span> <span class="en" id="hEn">曹效喜</span></h1>
+      <p class="role" id="hRole">Industrial Economics · Lecturer</p>
+      <p class="affil" id="hAffil">Tiangong University</p>
+      <p class="bio" id="hBio"></p>
+      <div class="hero-actions">
+        <a class="btn primary" href="#publications">View Publications</a>
+        <a class="btn" id="hMail" href="mailto:">Contact Me</a>
+      </div>
+      <div class="hero-stats" id="hStats"></div>
+    </div>
+  </div>
+</section>
+
+<main class="container">
+
+  <!-- ===== About ===== -->
+  <section id="about" class="block">
+    <h2 class="sec-title"><span>About Me</span></h2>
+    <div class="about-grid">
+      <div class="info-card">
+        <h3>Basic Information</h3>
+        <ul class="kv" id="infoKV"></ul>
+      </div>
+      <div class="about-extra">
+        <h3>Academic Service &amp; Affiliations</h3>
+        <ul class="dot" id="serviceList"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Education / Work ===== -->
+  <section id="education" class="block">
+    <h2 class="sec-title"><span>Education &amp; Work Experience</span></h2>
+    <div class="timeline" id="eduTimeline"></div>
+  </section>
+
+  <!-- ===== Research ===== -->
+  <section id="research" class="block">
+    <h2 class="sec-title"><span>Research Interests</span></h2>
+    <div class="cards" id="researchCards"></div>
+  </section>
+
+  <!-- ===== Publications ===== -->
+  <section id="publications" class="block">
+    <h2 class="sec-title"><span>Publications</span></h2>
+    <h3 class="sub">I. Published Papers</h3>
+    <ol class="papers" id="pubList"></ol>
+    <h3 class="sub">II. Working Papers</h3>
+    <ol class="papers" id="workList"></ol>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section id="projects" class="block">
+    <h2 class="sec-title"><span>Research Projects</span></h2>
+    <ul class="proj" id="projList"></ul>
+  </section>
+
+  <!-- ===== Honors ===== -->
+  <section id="honors" class="block">
+    <h2 class="sec-title"><span>Honors &amp; Awards</span></h2>
+    <div class="honors" id="honorList"></div>
+  </section>
+
+  <!-- ===== Experience ===== -->
+  <section id="experience" class="block">
+    <h2 class="sec-title"><span>Fieldwork &amp; Teaching</span></h2>
+    <ul class="dot" id="expList"></ul>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="block contact">
+    <h2 class="sec-title"><span>Contact</span></h2>
+    <div class="contact-box">
+      <p>Feel free to contact me regarding academic research, collaboration, and scholarly exchange.</p>
+      <ul class="contact-list" id="contactList"></ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <p>© <span id="year"></span> <span id="footName">Xiaoxi Cao</span> (曹效喜) · Lecturer, Tiangong University</p>
+  <p class="foot-note">This page is generated from my CV and is for academic exchange only.</p>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="Back to top">↑</button>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

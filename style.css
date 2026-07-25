@@ -63,6 +63,13 @@ a:hover{text-decoration:underline}
 }
 .theme-toggle:hover,.menu-btn:hover{border-color:var(--brand-2)}
 .menu-btn{display:none}
+.lang-toggle{
+  display:flex;align-items:center;justify-content:center;
+  background:var(--bg);border:1px solid var(--line);color:var(--text);
+  height:38px;padding:0 12px;border-radius:9px;cursor:pointer;font-size:.82rem;font-weight:700;
+  transition:.2s;white-space:nowrap;
+}
+.lang-toggle:hover{border-color:var(--brand-2);text-decoration:none;color:var(--brand)}
 
 /* ===== Hero ===== */
 .hero{
