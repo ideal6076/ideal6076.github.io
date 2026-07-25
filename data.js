@@ -14,7 +14,7 @@ const SITE = {
     enName: "Xiaoxi Cao",
     role: "产业经济学 · 讲师",
     affiliation: "天津工业大学",
-    bio: "主要关注人工智能与数字经济对产业升级、企业战略与环境可持续发展的影响，运用因果推断、机器学习与空间计量方法开展实证研究。已在 Regional Studies、Technology in Society、中国人口·资源与环境等 SSCI/SCI/CSSCI 期刊发表论文多篇，Google Scholar 与 CNKI 累计被引 400+ 次。",
+    bio: "主要关注人工智能与数字经济对产业升级、企业战略与环境可持续发展的影响，运用因果推断、机器学习与空间计量方法开展实证研究。已在 Regional Studies、Technology in Society、中国人口·资源与环境等 SSCI/SCI/CSSCI 期刊发表论文多篇，Google Scholar 与 CNKI 累计被引 600+ 次。",
     email: "2831789607@qq.com",
     phone: "131-3215-5672",
     photo: "assets/photo.jpg",
@@ -31,7 +31,7 @@ const SITE = {
     { k: "性别", v: "男" },
     { k: "籍贯", v: "安徽 · 淮南" },
     { k: "出生年月", v: "1995.01" },
-    { k: "政治面貌", v: "中共预备党员" },
+    { k: "政治面貌", v: "中共党员" },
     { k: "电子邮箱", v: "2831789607@qq.com" },
     { k: "联系电话", v: "131-3215-5672" }
   ],
@@ -39,7 +39,7 @@ const SITE = {
   /* ---------- 学术服务与社会兼职 ---------- */
   service: [
     "长期担任 Regional Studies、Cities、Financial Innovation、Energy、Urban Climate 等期刊匿名审稿人",
-    "Google Scholar 与 CNKI 累计引用次数超过 400 次",
+    "Google Scholar 与 CNKI 累计引用次数超过 600 次",
     "熟练掌握 Stata、R、ArcGIS 与 LaTeX 等科研工具",
     "熟练掌握因果推断、机器学习与自然语言处理等研究方法",
     "第六届香樟青苗计划学员"
